@@ -6,9 +6,13 @@
 
 ## Project links
 
-- **GitHub repository:** https://github.com/saronelly123-ui/week11-typescript-migration
-- **Live app:** Add your Vercel deployment URL.
-- **Demonstration video:** Add your 4–6 minute YouTube or Google Drive link.
+*GitHub repository:https://github.com/saronelly123-ui/week11-typescript-migration
+
+
+*Live app:https://week11-typescript-migration.vercel.app
+
+
+*Demonstration video:** Add your 4–6 minute YouTube or Google Drive link.
 
 ## What the app does
 
@@ -18,12 +22,12 @@ The project preserves the Week 9 functionality and uses the DummyJSON Users API,
 
 ## Tech stack
 
-- React 19 + Vite
-- TypeScript with `strict` and `noUncheckedIndexedAccess`
-- Tailwind CSS v4
-- TanStack Query, Axios, React Router
-- Zod runtime validation
-- Vitest schema tests
+* React 19 + Vite
+* TypeScript with `strict` and `noUncheckedIndexedAccess`
+* Tailwind CSS v4
+* TanStack Query, Axios, React Router
+* Zod runtime validation
+* Vitest schema tests
 
 ## Type organisation
 
@@ -51,11 +55,11 @@ API response types are inferred from Zod schemas using `z.infer`, so runtime val
 
 `src/test/type-tests.ts` verifies that TypeScript rejects:
 
-- A gender outside `female | male`.
-- An unsupported page size.
-- An unsupported sort field.
-- A component missing its required callback.
-- A query state missing its required page number.
+* A gender outside `female | male`.
+* An unsupported page size.
+* An unsupported sort field.
+* A component missing its required callback.
+* A query state missing its required page number.
 
 `src/test/user.schema.test.ts` includes six runtime schema tests, including malformed API payloads.
 
@@ -87,3 +91,4 @@ The production build runs TypeScript project checks before Vite bundles the appl
 The repository contains **21 commits**, documenting the project setup, TypeScript migration, API validation, component and hook typing, tests, documentation, and dependency lockfile.
 
 The supplied original source archive did not include its `.git` directory, so its earlier commit history could not be imported. The migration history therefore documents the work performed in this repository.
+
