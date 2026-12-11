@@ -6,15 +6,19 @@
 
 ## Project links
 
-*GitHub repository:https://github.com/saronelly123-ui/week11-typescript-migration
+\*GitHub repository:https://github.com/saronelly123-ui/week11-typescript-migration
+
 
 
 *Live app:https://week11-typescript-migration.vercel.app
 
 
-*Demonstration video:** Add your 4–6 minute YouTube or Google Drive link.
 
-## What the app does
+*Demonstration video:https://drive.google.com/file/d/10rrvkz-J0wiMwRboYpw5Kgxo0niQWR0s/view?usp=sharing
+
+
+
+What the app does
 
 A responsive members directory with server-side pagination (10/20/50 rows), sortable member name/email/age columns, 400ms debounced search, a gender filter, URL-synced table state, TanStack Query caching and next-page prefetching, loading/refreshing/empty/error states, and a dark Rwanda-inspired interface.
 
