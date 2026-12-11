@@ -2,7 +2,7 @@
 
 ## Project and migration scope
 
-Migrated the Week 9 `members-table` cooperative directory from React JavaScript to TypeScript. The existing Rwanda-themed directory, DummyJSON integration, URL-controlled table state, pagination, sorting, debounced search, gender filtering, TanStack Query caching/prefetching, and responsive table layout are retained.
+Migrated the Week 9 `members-table` cooperative directory from React JavaScript to TypeScript. The provided source ZIP did not include its original `.git` history, so this repository contains 19 new, ordered migration commits rather than the unavailable original project history. The existing Rwanda-themed directory, DummyJSON integration, URL-controlled table state, pagination, sorting, debounced search, gender filtering, TanStack Query caching/prefetching, and responsive table layout are retained.
 
 ## Migration order
 

@@ -78,4 +78,4 @@ npm run test
 npm run build
 ```
 
-The production build runs TypeScript project checks before Vite bundles the app. Do not weaken the strict compiler options to bypass errors.
+The production build runs TypeScript project checks before Vite bundles the app. The repository includes 19 ordered migration commits. The supplied original source archive did not include its `.git` directory, so its earlier commit history could not be imported. Do not weaken the strict compiler options to bypass errors.
